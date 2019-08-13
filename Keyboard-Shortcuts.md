@@ -13,7 +13,7 @@ Zoom In:
 
 * Touchpad: Two-finger pinch gesture
 * Mouse: `CMD` + `Scroll`
-* Keyboard: `CMD``+`
+* Keyboard: `CMD` + `+`
 
 Zoom Out:
 
