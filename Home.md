@@ -1,8 +1,8 @@
 Welcome!
 
 For users:
-* (Coming soon) Getting Started
-* (Coming soon) Keyboard shortcuts
+* [[Getting Started|Getting Started]]
+* [[Keyboard shortcuts|Keyboard Shortcuts]]
 
 For developers:
 * Getting Started
